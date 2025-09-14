@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thư Mời Tốt Nghiệp</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .invitation-card {
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+            max-width: 600px;
+            width: 100%;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+            color: white;
+            padding: 40px 30px;
+            text-align: center;
+            position: relative;
+        }
+
+        .header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grain" width="100" height="100" patternUnits="userSpaceOnUse"><circle cx="25" cy="25" r="1" fill="white" opacity="0.1"/><circle cx="75" cy="75" r="1" fill="white" opacity="0.1"/><circle cx="50" cy="10" r="0.5" fill="white" opacity="0.1"/></pattern></defs><rect width="100" height="100" fill="url(%23grain)"/></svg>');
+            opacity: 0.3;
+        }
+
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .header p {
+            font-size: 1.2em;
+            opacity: 0.9;
+            position: relative;
+            z-index: 1;
+        }
+
+        .content {
+            padding: 40px 30px;
+            text-align: center;
+        }
+
+        .graduate-photo {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 6px solid #4facfe;
+            margin: 0 auto 30px;
+            display: block;
+            box-shadow: 0 10px 30px rgba(79, 172, 254, 0.3);
+            transition: transform 0.3s ease;
+        }
+
+        .graduate-photo:hover {
+            transform: scale(1.05);
+        }
+
+        .graduate-name {
+            font-size: 2em;
+            color: #333;
+            margin-bottom: 20px;
+            font-weight: bold;
+        }
+
+        .graduation-info {
+            background: #f8f9fa;
+            border-radius: 15px;
+            padding: 30px;
+            margin: 30px 0;
+            border-left: 5px solid #4facfe;
+        }
+
+        .graduation-info h3 {
+            color: #4facfe;
+            font-size: 1.5em;
+            margin-bottom: 15px;
+        }
+
+        .info-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 0;
+            border-bottom: 1px solid #e9ecef;
+        }
+
+        .info-item:last-child {
+            border-bottom: none;
+        }
+
+        .info-label {
+            font-weight: bold;
+            color: #666;
+        }
+
+        .info-value {
+            color: #333;
+        }
+
+        .message {
+            font-size: 1.1em;
+            line-height: 1.6;
+            color: #555;
+            margin: 30px 0;
+            font-style: italic;
+        }
+
+        .celebration-details {
+            background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+            border-radius: 15px;
+            padding: 25px;
+            margin: 30px 0;
+        }
+
+        .celebration-details h3 {
+            color: #d63384;
+            margin-bottom: 15px;
+            font-size: 1.4em;
+        }
+
+        .celebration-details p {
+            color: #721c24;
+            margin: 8px 0;
+        }
+
+        .footer {
+            background: #333;
+            color: white;
+            padding: 20px 30px;
+            text-align: center;
+        }
+
+        .footer p {
+            margin: 5px 0;
+        }
+
+        .decorative-elements {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            font-size: 2em;
+            opacity: 0.1;
+        }
+
+        .celebration-icon {
+            font-size: 3em;
+            margin: 20px 0;
+            color: #4facfe;
+        }
+
+        @media (max-width: 768px) {
+            .invitation-card {
+                margin: 10px;
+            }
+            
+            .header h1 {
+                font-size: 2em;
+            }
+            
+            .graduate-photo {
+                width: 150px;
+                height: 150px;
+            }
+            
+            .graduate-name {
+                font-size: 1.5em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="invitation-card">
+        <div class="header">
+            <div class="decorative-elements">🎓</div>
+            <h1>LỄ TỐT NGHIỆP</h1>
+            <p>Chào mừng bạn đến với buổi lễ tốt nghiệp</p>
+        </div>
+
+        <div class="content">
+            <img src="20210399.png" alt="Ảnh tốt nghiệp" class="graduate-photo">
+            
+            <div class="graduate-name">Hoàng Đình Hùng</div>
+            
+            <div class="celebration-icon">🎉</div>
+            
+            <div class="graduation-info">
+                <h3>Thông tin lễ tốt nghiệp</h3>
+                <div class="info-item">
+                    <span class="info-label">Thời gian:</span>
+                    <span class="info-value">Sáng thứ 7, ngày 27/9/2025</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">Địa điểm:</span>
+                    <span class="info-value">Tòa nhà C2, Đại học Bách khoa Hà Nội</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">Thời gian bắt đầu:</span>
+                    <span class="info-value">7:00 AM</span>
+                </div>
+            </div>
+
+
+        </div>
+
+        <div class="footer">
+            <p><strong>Trân trọng kính mời!</strong></p>
+            <p>📞 Hotline: 0375838482</p>
+        </div>
+    </div>
+</body>
+</html>
